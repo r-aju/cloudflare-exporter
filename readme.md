@@ -346,30 +346,7 @@ The exporter fetches data from Cloudflare's GraphQL Analytics API using these qu
 | Load Balancer | `loadBalancingRequestsAdaptiveGroups` | Load balancer analytics |
 | Logpush | `logpushHealthAdaptiveGroups` | Logpush job health |
 
-## 🤝 Contributing
 
-We welcome contributions! Please see our [contributing guidelines](CONTRIBUTING.md) for details.
 
-### Development Setup
-```bash
-# Clone the repository
-git clone https://github.com/lablabs/cloudflare-exporter.git
-cd cloudflare-exporter
-
-# Build the binary
-go build -o cloudflare-exporter .
-
-# Run locally
-./cloudflare-exporter --cf_api_token="your-token"
-```
-
-### Testing
-```bash
-# Run tests
-go test ./...
-
-# Run with specific zones
-./cloudflare-exporter --cf_api_token="your-token" --cf_zones="zone1,zone2"
-```
 
 
